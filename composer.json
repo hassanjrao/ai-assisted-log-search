@@ -1,0 +1,44 @@
+{
+    "name": "hassanjrao/laravel-ai-log-search",
+    "description": "AI-assisted, natural-language log file search for Laravel. Streams huge log files without loading them into memory and turns plain-language questions into structured filters via Gemini or any OpenAI-compatible API.",
+    "keywords": ["laravel", "logs", "log-viewer", "ai", "search", "gemini", "openai"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Hassan",
+            "email": "hassanjrao@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^7.2.5|^8.0",
+        "ext-json": "*",
+        "illuminate/support": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0",
+        "illuminate/http": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^6.5|^7.0",
+        "nesbot/carbon": "^2.0|^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^8.5|^9.0|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Hassanjrao\\AiLogSearch\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Hassanjrao\\AiLogSearch\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Hassanjrao\\AiLogSearch\\AiLogSearchServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "sort-packages": true
+    }
+}
