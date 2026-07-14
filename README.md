@@ -17,6 +17,10 @@ The AI turns your request into a **structured filter** (levels, keywords, date r
 
 The UI is a single self-contained page (vanilla JS, no build step, no frontend framework required).
 
+## Demo
+
+🎥 [Watch a quick demo on Loom](https://www.loom.com/share/05dad156422b40c8bedf466b84b63ec7)
+
 ## Requirements
 
 - PHP 7.2.5+ or 8.x
